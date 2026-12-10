@@ -2,7 +2,6 @@
 # export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 export PATH="$HOME/bin:$HOME/.local/bin:/Applications/WezTerm.app/Contents/MacOS:$PATH"
 export PASSWORD_STORE_DIR="$HOME/repos/pass" 
-eval "$(starship init zsh)"
 
 # Path to your Oh My Zsh installation.
 export ZSH="$HOME/.oh-my-zsh"
@@ -11,7 +10,7 @@ export ZSH="$HOME/.oh-my-zsh"
 # load a random theme each time Oh My Zsh is loaded, in which case,
 # to know which specific one was loaded, run: echo $RANDOM_THEME
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
-ZSH_THEME="robbyrussell"
+ZSH_THEME=""  # prompt is starship (initialized after oh-my-zsh below)
 
 # Set list of themes to pick from when loading at random
 # Setting this variable when ZSH_THEME=random will cause zsh to load
@@ -76,6 +75,9 @@ ZSH_THEME="robbyrussell"
 plugins=(git vi-mode)
 
 source $ZSH/oh-my-zsh.sh
+
+# starship prompt (must come after oh-my-zsh so no theme overrides it)
+eval "$(starship init zsh)"
 
 # User configuration
 

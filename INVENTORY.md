@@ -2,8 +2,8 @@
 
 ## Shell
 - zsh + oh-my-zsh (`~/.oh-my-zsh`, upstream clone; `custom/` holds only stock examples)
-- Theme: `robbyrussell`. Note: `starship init zsh` runs *before* oh-my-zsh is sourced,
-  so the theme overwrites `$PROMPT` and starship is effectively inactive. No `starship.toml`.
+- Theme: none (`ZSH_THEME=""`). The prompt is starship, initialized *after* oh-my-zsh is
+  sourced so nothing overrides it. No `starship.toml` (starship defaults).
 - Plugins: `git`, `vi-mode` (vi keymap: `viins` is bound to `main`)
 - Aliases (in `~/.zshrc`): `ll`, `lt`, `n`→nnn, `tf`→terraform. The repo's `zsh/.zsh_aliases/*` is not sourced by the live `.zshrc`.
 
