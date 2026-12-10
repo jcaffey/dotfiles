@@ -20,6 +20,7 @@
 !guides/**
 !hyper/.hyper.js
 !install.md
+!INVENTORY.md
 !lazy-vim/**
 !mbsync/**
 !msmtp/**
