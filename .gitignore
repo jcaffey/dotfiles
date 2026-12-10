@@ -28,6 +28,7 @@
 !nvm/.nvm/.npmrc
 !repo.md
 !ripgrep/ripgrep.rc
+!starship/**
 !sup/**
 !tmux/.tmux.conf
 !tmux/.tmux/darwin.conf

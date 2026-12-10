@@ -1,0 +1,20 @@
+# Starship prompt config. Stowed to ~/.config/starship.toml (`stow starship`).
+# Docs: https://starship.rs/config/
+# Starts from starship's defaults; override modules below.
+"$schema" = 'https://starship.rs/config-schema.json'
+
+# Blank line between prompts.
+add_newline = true
+
+# Give slow modules (git in big repos, language versions) up to 1s.
+command_timeout = 1000
+
+# Prompt character; reflects zsh vi-mode (insert vs. normal).
+[character]
+success_symbol = '[❯](bold green)'
+error_symbol = '[❯](bold red)'
+vimcmd_symbol = '[❮](bold green)'
+
+# Show how long a command took if it ran longer than 2s.
+[cmd_duration]
+min_time = 2_000
